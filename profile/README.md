@@ -88,7 +88,7 @@ $ slacker-dev --run
 | Member | Specialty | Callsign |
 | :--- | :--- | :--- |
 | **Camden_dev.PH** | Systems & Web Engineering | `SYSTEMS SLACKER` |
-| **Yalun** | Automation & Workflows | `AUTOMATION SLACKER` |
+| **Yalun (Former Member)** | Automation & Workflows | `AUTOMATION SLACKER` |
 | **Cmystic** | Software Integration & Development | `INTEGRATION SLACKER` |
 
 <sub>Different specialties. Shared standards. One team.</sub>
